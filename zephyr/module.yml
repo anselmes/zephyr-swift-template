@@ -1,0 +1,5 @@
+name: zephyr-swift-template
+
+build:
+  cmake: .
+  kconfig: Kconfig
