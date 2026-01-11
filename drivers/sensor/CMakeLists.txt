@@ -1,1 +1,0 @@
-add_subdirectory_ifdef(CONFIG_EXAMPLE_SENSOR example_sensor)
